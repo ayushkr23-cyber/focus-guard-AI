@@ -1,0 +1,12 @@
+streamlit
+pygetwindow
+plyer
+pandas
+
+### To run it on your computer:
+1. Open your terminal in VS Code.
+2. Run `pip install streamlit pygetwindow plyer pandas`.
+3. Type `streamlit run focus_guard.py`.
+4. Your browser will open a beautiful, professional study dashboard!
+
+This is much more impressive than a terminal script. It shows you know how to build **Full-Stack Python Tools** with a User Interface. Your brother will find it much harder to close or ignore a professional-looking dashboard!
